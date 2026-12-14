@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Cup</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+<!-- header -->
+<nav class="navbar navbar-expand-lg bg-warning">
+  <div class="container">
+    <a class="navbar-brand fs-2 fw-bold" href="index.html">COFFEE CUP</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-body-secondary" href="product.html">ПРОДУКТИ</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-body-secondary" href="about.html">ЗА НАС</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-body-secondary" href="coffeeshop.html">COFFEE SHOP</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold text-body-secondary" href="contact.html">КОНТАКТ</a>
+        </li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-2 ms-lg-3">
+        <!-- Язык -->
+        <div class="dropdown">
+          <button class="btn dropdown-toggle" type="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            Български
+          </button>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li><a class="dropdown-item" href="#">Английски</a></li>
+            <li><a class="dropdown-item" href="#">Руски</a></li>
+          </ul>
+        </div>
+
+        <!-- Акаунт -->
+        <div class="dropdown">
+          <button class="btn dropdown-toggle" type="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-person-circle"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-dark">
+            <li>
+              <a href="#offcanvasRight" class="dropdown-item"
+                data-bs-toggle="offcanvas">Вход</a>
+            </li>
+            <li>
+              <a href="#offcanvasRightR" class="dropdown-item"
+                data-bs-toggle="offcanvas">Регистрация</a>
+            </li>
+          </ul>
+        </div>
+
+        <a href="#" class="btn btn-outline-light text-dark">
+          Cart <span class="badge text-bg-dark rounded-4">0</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container">
+  <div class="display-4 text-center pt-3">Специално кафе</div>
+  <div class="border border-bottom my-3"></div>
+  <div class="fs-5 pb-3">Специалното кафе се отглежда с огромна всеотдайност и внимание от съответния фермер. Само най-добрите кафени зърна достигат до пазара и затова са високо оценени с над 85 точки от скала 100, поради техните наситени вкусове и аромати.</div>
+
+
+<!-- поиск -->
+  
+<!-- поиск -->
+<div class="row border-bottom py-2 align-items-center gy-2">
+
+ <div class="col-12 col-md-6 d-none d-md-flex justify-content-center justify-content-md-start">
+  <a href="#"><i class="bi bi-grid-3x3-gap fs-4 text-dark"></i></a>
+  <a href="#"><i class="bi bi-layout-text-window fs-4 text-dark ms-2"></i></a>
+</div>
+
+  <div class="col-12 col-md-6 d-flex justify-content-center justify-content-md-end">
+    <div class="d-flex flex-wrap justify-content-center gap-2">
+
+      <div class="btn-group gap-2">
+        <input type="text" class="form-control form-control-sm" placeholder="Търсене..">
+
+        <button class="btn btn-outline-dark btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          По подразбиране
+        </button>
+
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Име(А-Я)</a></li>
+          <li><a class="dropdown-item" href="#">Име(Я-А)</a></li>
+          <li><a class="dropdown-item" href="#">Цена(най-ниска > най-висока)</a></li>
+          <li><a class="dropdown-item" href="#">Цена(най-висока > най-ниска)</a></li>
+          <li><a class="dropdown-item" href="#">Оценка(най-висока)</a></li>
+          <li><a class="dropdown-item" href="#">Оценка(най-ниска)</a></li>
+          <li><a class="dropdown-item" href="#">Модел(А-Я)</a></li>
+          <li><a class="dropdown-item" href="#">Модел(Я-А)</a></li>
+        </ul>
+      </div>
+
+      <div class="btn-group">
+        <button class="btn btn-outline-dark btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Показване
+        </button>
+
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">12</a></li>
+          <li><a class="dropdown-item" href="#">25</a></li>
+          <li><a class="dropdown-item" href="#">50</a></li>
+          <li><a class="dropdown-item" href="#">75</a></li>
+          <li><a class="dropdown-item" href="#">100</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+
+<!-- продукты, кофе -->
+<div class="row mt-3 mb-3 gy-3 justify-content-center">
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/martines-peru.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Peru Añas Blue</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;13.50
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/martines-larosa.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Colombia La Rosa project</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;15.50
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/martines-elsalvador.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">El Salvador Lyquidambar</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;13.50
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/martines-sidamo.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Ethiopia Sidamo Sase Rodoo</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;17.70
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/snack-lapachuca.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Costa Rica La Pachuca</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;17.50
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/snack-lasnubes.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Costa Rica Las Nubes</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;15.50
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/martines-aldo.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Guatemala Aldo Alnesse</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;13.50
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/snack-jairoarcila.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Colombia Lychee Jairo Arcila</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;18.50
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/snack-popayan.png">
+      <div class="card-body text-center pb-3 pt-4" alt="coffee-beans">
+        <p class="lead fw-bold lh-sm">Colombia Popayan Decaf</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;14.50
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/snack-blend.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Бленд за градско еспресо</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;10.50
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/snack-yaye.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Ethiopia Yaye Anaerobic</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;23.00
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-xl-3 col-md-4 col-12">
+    <div class="card">
+      <img class="card-img-top" src="image/snack-elpuente.png" alt="coffee-beans">
+      <div class="card-body text-center pb-3 pt-4">
+        <p class="lead fw-bold lh-sm">Honduras - El Puente</p>
+        <div class="mb-4 fw-bold fs-4"> 
+          &euro;16.70
+        </div>
+        <a href="#" class="btn btn-dark"><i class="bi bi-bag"></i> КУПИ</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- страницы -->
+<nav aria-label="Page navigation example">
+  <ul class="pagination justify-content-center">
+    <li class="page-item ">
+      <a class="page-link text-dark" href="#" aria-label="Previous">
+        <span aria-hidden="true">&laquo;</span>
+      </a>
+    </li>
+    <li class="page-item"><a class="page-link text-dark" href="#">1</a></li>
+    <li class="page-item"><a class="page-link text-dark" href="#">2</a></li>
+    <li class="page-item"><a class="page-link text-dark" href="#">3</a></li>
+    <li class="page-item">
+      <a class="page-link text-dark" href="#" aria-label="Next">
+        <span aria-hidden="true">&raquo;</span>
+      </a>
+    </li>
+  </ul>
+</nav>
+</div>
+
+
+<!-- вход -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasRightLabel">Вход в акаунт</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <form action="">
+          <input type="email" class="form-control py-3" placeholder="Ел. поща">
+          <input type="password" class="form-control my-3 py-3" placeholder="Парола">
+          <input type="submit" class="btn btn-warning" value="Влез">
+        </form>
+  </div>
+</div>
+
+<!-- регистрация -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRightR" aria-labelledby="offcanvasRightLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasRightLabel">Регистрация</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <form action="">
+          <label for="firstname" class="form-label mt-2">Име: <span class="text-danger">*</span></label>
+          <input type="text" class="form-control" placeholder="Име:">
+          <label for="lastname" class="form-label mt-2">Фамилия: <span class="text-danger">*</span></label>
+          <input type="text" class="form-control" placeholder="Фамилия:">
+
+          <label for="email" class="form-label mt-2">Ел. поща: <span class="text-danger">*</span></label>
+          <input type="email" class="form-control" placeholder="Ел. поща:">
+          <label for="phone" class="form-label mt-2">Телефон: <span class="text-danger">*</span></label>
+          <input type="text" class="form-control" placeholder="Телефон:">
+
+          
+
+          <label for="password" class="form-label mt-2">Парола: <span class="text-danger">*</span></label>
+          <input type="password" class="form-control" placeholder="Парола:">
+
+          <label for="passwordrep" class="form-label mt-2">Въведи отново парола: <span class="text-danger">*</span></label>
+          <input type="passwor" class="form-control" placeholder="Въведи отново парола:">
+
+          <input type="submit" class="btn btn-warning mt-3" value="Създай акаунт">
+
+        </form>
+  </div>
+</div>
+
+<!-- footer -->
+
+<div class="bg-black py-3">
+  <div class="container pb-3">
+    <div class="row align-items-center pt-3 gy-3">
+
+      <div class="col-12 col-lg-4 text-light text-center text-lg-start">
+        <a href="index.html" class="nav-link text-light">
+          &copy; 2018 COFFEE CUP EDITION
+        </a>
+      </div>
+
+      <div class="col-12 col-lg-4 text-center">
+        <a href="https://www.facebook.com/people/Coffee-Cup/100082477575446/#" class="text-decoration-none text-light me-3">
+          <i class="bi bi-facebook"></i>
+        </a>
+        <a href="#" class="text-decoration-none text-light me-3">
+          <i class="bi bi-twitter"></i>
+        </a>
+        <a href="https://www.instagram.com/coffeecup.bg"
+          class="text-decoration-none text-light">
+          <i class="bi bi-instagram"></i>
+        </a>
+      </div>
+
+      <div class="col-12 col-lg-4">
+        <ul class="nav justify-content-center justify-content-lg-end">
+          <li class="nav-item">
+            <a href="product.html" class="nav-link text-light">ПРОДУКТИ</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link text-light">ЗА НАС</a>
+          </li>
+          <li class="nav-item">
+            <a href="coffeeshop.html" class="nav-link text-light">COFFEE SHOP</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link text-light">КОНТАКТ</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
